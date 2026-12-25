@@ -1,0 +1,8 @@
+/build/
+/android/assets/
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+/storage-test.png
